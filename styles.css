@@ -1,0 +1,42 @@
+
+
+
+
+
+.nav{
+
+   background: linear-gradient(to right,white,yellow);
+   margin: 0;
+   padding:15px 60px;
+   width: 100%;
+
+}    
+.nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    gap: 35px;
+
+}
+.nav ul li{
+  margin: 0 15px;
+
+}
+body{
+    margin:0;
+    padding:0;
+    text-align: center ;
+
+}
+nav ul li a{
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+    font-size: 25px;
+}
+
+  
